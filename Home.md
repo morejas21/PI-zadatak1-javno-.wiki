@@ -1,0 +1,3 @@
+2.1 | Perspektiva proizvoda | Perspektivno gledano ovo programsko rješenje je samostalni sustav u vlasništvu Fakulteta organizacije i informatike iz Varaždina koje služi za evaluaciju studenata na svim studijima fakulteta. Riječ je o jednostavnom programu koji prikazuje studenta te potrebne uvjete za potpis te postoji mogućnost upisa odnosno evaluacije koja je usko vezana za sve ocjenske aktivnosti na svim kolegijima.
+-|-|-
+2.2 | Funkcija proizvoda | Funkcijski gledano potrebno je omogućiti profesoru odnosno nositelju da za svakog studenta koji pohađa njegov kolegij unese odnosno da evaluira studenta na temelju rezultata ostvarenih na raznim ocjenskim aktivnostima, npr. kolokviji, zadaće, usmena ispitivanja i slično.
